@@ -3,20 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policies — Kysbet Android Utility Suites</title>
+  <title>Privacy Policies — Kitwise</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #0f172a; background: #f8fafc; line-height: 1.6; }
-    h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
-    p.sub { color: #475569; margin-top: 0; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px 20px; margin: 14px 0; display: block; text-decoration: none; color: inherit; }
-    .card:hover { border-color: #1d4ed8; }
-    .title { font-weight: 700; font-size: 1.1rem; color: #1d4ed8; }
+    :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; color: var(--ink); background: #f8fafc; line-height: 1.65; }
+    .bar { background: linear-gradient(120deg,#2e1065 0%,#4c1d95 45%,#0e7490 100%); color:#fff; }
+    .bar .in { max-width: 820px; margin: 0 auto; padding: 14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .brand { display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; font-weight:800; font-size:1.15rem; letter-spacing:-.2px; }
+    .brand em { font-style:normal; color:#67e8f9; }
+    .bar nav a { color:#e0e7ff; text-decoration:none; font-weight:600; font-size:.95rem; margin-left:16px; }
+    .bar nav a:hover { color:#fff; }
+    main { max-width: 820px; margin: 0 auto; padding: 36px 20px 20px; }
+    .doc { background:#fff; border:1px solid var(--line); border-radius:18px; padding: 30px 32px; }
+    h1 { font-size: 1.8rem; margin: 0 0 .25rem; letter-spacing:-.4px; }
+    h2 { font-size: 1.15rem; margin-top: 1.8rem; color: #5b21b6; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    a { color:#1d4ed8; }
+    footer { max-width: 820px; margin: 0 auto; padding: 18px 20px 40px; color: var(--muted); font-size: .88rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    footer a { color: var(--muted); }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 14px 0; display: block; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+    .card:hover { border-color: #7c3aed; transform: translateY(-2px); }
+    .title { font-weight: 700; font-size: 1.1rem; color: #4c1d95; }
     .desc { color: #475569; font-size: 0.95rem; margin-top: 4px; }
+    @media (max-width:560px){ .doc{padding:22px 18px} .bar nav a{margin-left:10px} }
   </style>
 </head>
 <body>
+  <header class="bar"><div class="in">
+    <a class="brand" href="https://ep2k17-star.github.io/"><svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".55" stop-color="#06b6d4"/><stop offset="1" stop-color="#f43f5e"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#lg)"/><path d="M13 10v20M13 20l11-10M17 17l9 13" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Kit<em>wise</em></span></a>
+    <nav><a href="https://ep2k17-star.github.io/#apps">Apps</a><a href="./">Privacy</a><a href="https://ep2k17-star.github.io/support.html">Support</a></nav>
+  </div></header>
+  <main>
   <h1>Privacy Policies</h1>
-  <p class="sub">Kysbet Android Utility Suites</p>
+  <p class="meta">Privacy policies for the Kitwise apps on Android and iPhone / iPad. Questions? Visit <a href="https://ep2k17-star.github.io/support.html">Kitwise Support</a>.</p>
   <a class="card" href="pocket-toolbox.html">
     <div class="title">Pocket Toolbox</div>
     <div class="desc">6 hardware, sensor &amp; device diagnostic tools</div>
@@ -37,5 +57,7 @@
     <div class="title">ChronoKit</div>
     <div class="desc">5 time, clock, timer, date &amp; rhythm tools</div>
   </a>
+  </main>
+  <footer><span>&copy; 2026 Kitwise. All rights reserved.</span><span><a href="https://ep2k17-star.github.io/">ep2k17-star.github.io</a> &bull; <a href="https://ep2k17-star.github.io/support.html">Support</a></span></footer>
 </body>
 </html>
